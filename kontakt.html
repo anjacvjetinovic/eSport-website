@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>eSport | Kontakt</title>
+        <link rel="stylesheet" href="./stil/stil.css">
+        <link rel="website icon" type="png" href="./slike/esportLogo.webp">
+        <script defer src="forma.js"></script>
+        <script src="stranice.js"></script>
+
+        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css" integrity="sha512-Evv84Mr4kqVGRNSgIGL/F/aIDqQb7xQ2vcrdIwxfjThSH8CSR7PBEakCr51Ck+w+/U6swU2Im1vVX0SVk9ABhg==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+        <link href="https://fonts.googleapis.com/css2?family=Playfair+Display&display=swap" rel="stylesheet">
+        
+    </head>
+    <body>
+        <div class="container1">
+            <header class="header-1">
+                <h1 class="title-header-1">E-SPORT</h1>
+                <!--  prozirnost
+                    <div class="overlay">
+                        <h1 class="title-header-1">E-SPORT</h1>
+                     </div>
+                -->
+            </header>
+            <nav>
+                <div class="menu-toggle" onclick="document.querySelector('nav ul').classList.toggle('show')">
+                    <i class="fa-solid fa-bars"></i>
+                  </div>
+                <ul>
+                    <li><a href="index.html" onclick="trackVisit('index.html')">POČETNA</a></li>
+                    <li><a href="turniri.html" onclick="trackVisit('turniri.html')">TURNIRI</a></li>
+                    <li><a href="galerija.html" onclick="trackVisit('galerija.html')">GALERIJA</a></li>
+                    <li><a href="igre.html" onclick="trackVisit('igre.html')">IGRE</a></li>
+                    <li class="active"><a href="kontakt.html" onclick="trackVisit('kontakt.html')">KONTAKT</a></li>
+                </ul>    
+            </nav>
+        </div>
+
+        <main class="form" >
+            <form action="#" id="forma" method="GET" name="forma">
+                <caption><span class="form-title"><i class="fa-solid fa-pen-to-square" id="formIcon">Unesite podatke:</i></span></caption>
+                <hr id="kontaktLine">
+                <div class="form-container1">
+                    <label for="name">Ime</label>
+                    <input type="text" name="name" id="name" placeholder="Unesite ime:">
+                    <span id="name-error"></span>
+                </div>
+                <div class="form-container2">
+                    <label for="surname">Prezime</label>
+                    <input type="text" id="surname" name="surname" placeholder="Unesite prezime">
+                    <span id="surname-error"></span>
+                </div>
+                 <div class="form-container3">
+                    <label for="e-mail">E-mail</label>
+                    <input type="text" id="email" name="email" placeholder="Unesite e-mail adresu">
+                    <span id="email-error"></span>
+                </div>
+                <div class="form-container4">
+                    <label for="password">Lozinka</label>
+                    <input type="password" id="password" name="password" placeholder="Unesite lozinku">
+                    <span id="password-error"></span>
+                </div>
+                <div class="form-container5">
+                    <label for="re-password">Potvrdite lozinku</label>
+                    <input type="password" id="re-password" name="re-password" placeholder="Ponovo unesite lozinku">
+                    <span id="re-password-error"></span>
+                </div>
+                <div class="form-container6">
+                    <label for="message">Napišite poruku</label>
+                    <textarea id="message" name="message" placeholder="Unesite poruku"></textarea>
+                    <span id="text-error"></span>
+                </div>
+                <div class="form-container7">
+                    <button type="submit" id="submit" name="submit">Pošaljite</button>
+                </div>
+            </form>
+        </main>
+        
+
+
+
+        <footer class="footer">
+            <div class="footer-box1">
+                <div>
+                    <h3 class="footer_title-1"> Nedavno ste posetili:</h3>
+                    <ul class="footer_list-1" id="popular-links"></ul>
+                </div>
+            </div>
+            <div class="footer-box2">
+                <h3 class="footer-sponsors">Sponzori:</h3>
+                <img src="./slike/cocaColaa.png" alt="cocaCola">
+                <img src="./slike/tst.png" alt="tst">
+                <img src="./slike/nvidia.png" alt="nvidia">
+                <img src="./slike/logitech.png" alt="logitech">
+                <img src="./slike/srbija.png" alt="esport savez Srbije">
+            </div>
+        </footer>  
+
+    </body>
+</html>

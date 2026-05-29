@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>eSport | Turniri</title>
+        <link rel="stylesheet" href="./stil/stil.css">
+        <link rel="website icon" type="png" href="./slike/esportLogo.webp">
+
+        <script src="slider.js"></script>
+        <script src="stranice.js"></script>
+
+
+
+        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css" integrity="sha512-Evv84Mr4kqVGRNSgIGL/F/aIDqQb7xQ2vcrdIwxfjThSH8CSR7PBEakCr51Ck+w+/U6swU2Im1vVX0SVk9ABhg==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+        <link href="https://fonts.googleapis.com/css2?family=Playfair+Display&display=swap" rel="stylesheet">
+        
+    </head>
+    <body>
+        <div class="container1">
+            <header class="header-1">
+                <h1 class="title-header-1">E-SPORT</h1>
+
+                <!--  prozirnost
+                    <div class="overlay">
+                        <h1 class="title-header-1">E-SPORT</h1>
+                     </div>
+                -->
+            </header>
+            <nav>
+                <div class="menu-toggle" onclick="document.querySelector('nav ul').classList.toggle('show')">
+                    <i class="fa-solid fa-bars"></i>
+                  </div>
+                <ul>
+                    <li><a href="index.html" onclick="trackVisit('index.html')">POČETNA</a></li>
+                    <li class="active"><a href="turniri.html" onclick="trackVisit('turniri.html')">TURNIRI</a></li>
+                    <li><a href="galerija.html" onclick="trackVisit('galerija.html')">GALERIJA</a></li>
+                    <li><a href="igre.html" onclick="trackVisit('igre.html')">IGRE</a></li>
+                    <li><a href="kontakt.html" onclick="trackVisit('kontakt.html')">KONTAKT</a></li>
+                </ul>    
+            </nav>
+        </div>
+        <br>
+
+
+        <div class="content">
+            <div class="left-section">
+            <div class="videos">
+              <h2 id="turniri">Mečevi uživo</h2>
+              <div class="video-card">
+              <div class="video-text">
+                <div class="asideDiv"><img src="./slike/tylo.png" alt="tylo">TYLO vs <img src="./slike/vitality.png" alt="vitalitz">Vitality</div>
+                <div class="asideDiv"><img src="./slike/navi.png" alt="navi">NAVI vs <img src="./slike/gx.png" alt="gx">GX</div>
+                <div class="asideDiv"><img src="./slike/cloud9.png" alt="cloud9">Cloud9 vs <img src="./slike/leviatan.png" alt="leviatan">Leviatan</div>
+              </div> <br>
+            </div>
+              <h2 id="turniri">Predstojeći događaji</h2>
+              <div class="video-card">
+              <div class="video-text">
+                    <div class="asideDiv"><img src="./slike/100t.png" alt="100T">100T vs <img src="./slike/g2.png" alt="G2">G2</div>
+                    <div class="asideDiv"><img src="./slike/t1.png" alt="T1">T1 vs <img src="./slike/ns.png" alt="NS">NS</div>
+                    <div class="asideDiv"><img src="./slike/onic.png" alt="ONIC">ONIC vs <img src="./slike/dewa.png" alt="DEWA">DEWA</div>
+            </div>
+              <video controls poster="./slike/posterr.png" src="video2.mp4"></video>     <!-- snimak-->
+            </div> <br>
+            <h2 id="turniri">Najistaknutiji turnir u 2024. godini</h2>
+            <div class="video-card">
+              <div class="video-text">
+                <p> <i> ALGS 2024 Championship</i> oduševio je fanove spektakularnim finalom. <br> Pobednička ekipa je briljirala preciznom taktikom i 
+                    timskim radom, zasluženo osvojivši titulu. Pobednici ALGS 2024 Championshipa bili su tim <strong>GoNext.</strong> <br>
+                    Takmičenje je održano u Saporu, Japan, od 29. januara do 2. februara 2025. Tim je tokom finala pokazao izuzetnu igru, pobedivši u 
+                    dve od poslednja tri meča, što im je omogućilo da osvoje nagradni fond od 600.000 dolara. <br>
+                    Njihova igra postavila je nove standarde u e-sportu i motivisala mlađe igrače da teže ka vrhunskim rezultatima.</p>
+              </div>
+                <img src="./slike/winners.jpg" alt="winners" style="height: 160px; width: 250px; margin-left: 40px;">            
+                </div>
+          </div>
+            </div>
+
+          <div class="right-section">
+            <section class="turniri">
+                <h2>Pravila učešća na turniru!</h2>
+                        <ul>
+                            <li>Da bi učestvovali na turniru, igrači i timovi moraju se registrovati u predviđenom roku i potvrditi prijavu! <br></li> 
+                            <li>Svaki učesnik je dužan da poštuje pravila fer-pleja, sportsko ponašanje i odluke sudija. <br></li> 
+                            <li>Potrebno je imati validan nalog za igru i obezbediti stabilnu internet konekciju. <br></li> 
+                            <li>Korišćenje čitova, skripti, bugova ili bilo kakvih nedozvoljenih programa strogo je zabranjeno i vodi 
+                                do trenutne diskvalifikacije. <br></li> 
+                            <li>Komunikacija sa protivnicima i organizatorima mora biti korektna i bez uvredljivog sadržaja. <br></li> 
+                            <li>Organizatori zadržavaju pravo da menjaju raspored mečeva i pravila u skladu sa potrebama 
+                                turnira, kao i da odluče u situacijama koje nisu izričito definisane. <br></li> 
+                            <li>Učestvovanjem na turniru, igrači prihvataju sva pravila i obaveze.</li> 
+                        </ul>
+                </section>
+
+
+        <section class="turniri-tabela">
+            <h2>Raspored turnira</h2>
+          <table>
+            <thead>
+              <tr>
+                <th>Datum</th>
+                <th>Turnir</th>
+                <th>Igra</th>
+                <th>Lokacija</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>2. jun 2025</td>
+                <td>CEO 2025</td>
+                <td>FGC</td>
+                <td>Nemačka</td>
+              </tr>
+              <tr>
+                <td>5. avgust 2025</td>
+                <td>CS:GO – Balkan Cup 2025</td>
+                <td>CS:GO</td>
+                <td>Srbija</td>
+              </tr>
+              <tr>
+                <td>25. avgust 2025</td>
+                <td>Mid-Season Invitation 2025</td>
+                <td>league of Legends</td>
+                <td>SAD</td>
+              </tr>
+              <tr>
+                <td>12. septembar 2025</td>
+                <td>Valorant Masters</td>
+                <td>Valorant</td>
+                <td>Francuska</td>
+              </tr>
+              <tr>
+                <td>10. septembar 2025</td>
+                <td>Fortnite World Cup 2025</td>
+                <td>Fortnite</td>
+                <td>Brazil</td>
+              </tr>
+              <tr>
+                <td>5. oktobar 2025</td>
+                <td>League of Legends Worlds 2025</td>
+                <td>League of Legends</td>
+                <td>Kina</td>
+              </tr>
+              <tr>
+                <td>13. novembar 2025</td>
+                <td>Overwatch World Cup 2025</td>
+                <td>Overwatch 2</td>
+                <td>Danska</td>
+              </tr>
+              <tr>
+                <td>20. decembar 2025</td>
+                <td>VCT 2025: Masters Toronto</td>
+                <td>Valorant</td>
+                <td>Toronto</td>
+              </tr>
+            </tbody>
+          </table>
+        </section> 
+
+        
+        <section id="pocetna" class="momentsVideo">
+            <a href="https://www.youtube.com/watch?v=d1FmhJI7fWg" target="_blank">
+                <video autoplay muted loop id ="moments">
+                    <source src="./moments.mp4" type="video/mp4">
+                    not support
+                </video>
+            </a>
+
+            <p> Najbolje trenutke iz sveta eSporta možete pogledati ovde! <br>Klikom na video iznad pogledajte ceo snimak.</p>
+        </section>
+
+
+
+        </div>
+    </div>
+
+
+
+
+        <footer class="footer">
+            <div class="footer-box1">
+                <div>
+                    <h3 class="footer_title-1"> Nedavno ste posetili:</h3>
+                    <ul class="footer_list-1" id="popular-links"></ul>
+                </div>
+            </div>
+            <div class="footer-box2">
+                <h3 class="footer-sponsors">Sponzori:</h3>
+                <img src="./slike/cocaColaa.png" alt="cocaCola">
+                <img src="./slike/tst.png" alt="tst">
+                <img src="./slike/nvidia.png" alt="nvidia">
+                <img src="./slike/logitech.png" alt="logitech">
+                <img src="./slike/srbija.png" alt="esport savez Srbije">
+            </div>
+        </footer>  
+
+    </body>
+</html>

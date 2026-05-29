@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>eSport | Galerija</title>
+        <link rel="stylesheet" href="./stil/stil.css">
+        <link rel="website icon" type="png" href="./slike/esportLogo.webp">
+
+        <script src="stranice.js"></script>
+
+
+        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css" integrity="sha512-Evv84Mr4kqVGRNSgIGL/F/aIDqQb7xQ2vcrdIwxfjThSH8CSR7PBEakCr51Ck+w+/U6swU2Im1vVX0SVk9ABhg==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+        <link href="https://fonts.googleapis.com/css2?family=Playfair+Display&display=swap" rel="stylesheet">
+        
+    </head>
+    <body>
+        <div class="container1">
+            <header class="header-1">
+                <h1 class="title-header-1">E-SPORT</h1>
+
+                <!--  prozirnost
+                    <div class="overlay">
+                        <h1 class="title-header-1">E-SPORT</h1>
+                     </div>
+                -->
+            </header>
+            <nav>
+                <div class="menu-toggle" onclick="document.querySelector('nav ul').classList.toggle('show')">
+                    <i class="fa-solid fa-bars"></i>
+                  </div>
+                <ul>
+                    <li><a href="index.html" onclick="trackVisit('index.html')">POČETNA</a></li>
+                    <li><a href="turniri.html" onclick="trackVisit('turniri.html')">TURNIRI</a></li>
+                    <li class="active"><a href="galerija.html" onclick="trackVisit('galerija.html')">GALERIJA</a></li>
+                    <li><a href="igre.html" onclick="trackVisit('igre.html')">IGRE</a></li>
+                    <li><a href="kontakt.html" onclick="trackVisit('kontakt.html')">KONTAKT</a></li>
+                </ul>    
+            </nav>
+        </div>
+
+        <header class="header">
+            <h1>Galerija - najbolji momenti iz e-Sport sveta!</h1>
+        </header>
+
+        <section class="galery-grid">
+            <div class="galery-img">
+                <img src="./slike/niKo.png" alt="niKo">
+                <p class="desc-img"><i>Nikola Kovač</i> jedan od najboljih riflera u CS2, član ekipe G2.</p>
+            </div>
+            <div class="galery-img">
+                <img src="./slike/annja.jpg" alt="annja">
+                <p class="desc-img"><i>Anja Vasalic</i> vodeća žena na e-sport sceni Srbije u FPS igrama.</p>
+            </div>
+            <div class="galery-img">
+                <img src="./slike/Dragon.jpeg" alt="dragon">
+                <p class="desc-img"><i>Nikola Bošković</i> profesionalni CS2 igrač iz Srbije, nastupa za 
+                    Partizan Esports sa brojnim top 3 plasmanima.</p>
+            </div>
+            <div class="galery-img">
+                <img src="./slike/gal1.png" alt="cs:go">
+                <p class="desc-img">Nova CS:GO ekipa</p>
+            </div>
+            <div class="galery-img">
+                <img src="./slike/iNation.jpg" alt="iNation">
+                <p class="desc-img"><i>iNation</i> najpoznatiji srpski CS tim sa bogatom istorijom takmičenja 
+                    na evropskoj sceni i osvajanjem brojnih turnira.</p>
+            </div>
+            <div class="galery-img">
+                <img src="./slike/Levelup.webp" alt="lvlUo">
+                <p class="desc-img"><i>Levelup</i> Srpski e-sport tim koji se istakao u Dota 2 i CS:GO turnirima, 
+                    aktivan i prepoznat u regionalnim ligama.</p>
+            </div>
+            <div class="galery-img">
+                <img src="./slike/pobednik.jpg" alt="pobednik">
+                <p class="desc-img">Pobednik velikog svetskog prvenstva u StarCraft igri</p>
+            </div>
+            <div class="galery-img">
+                <img src="./slike/igraci.jpg" alt="igraci">
+                <p class="desc-img">League of Legends World Championship 2022</p>
+            </div>
+            <div class="galery-img">
+                <img src="./slike/arena.jpg" alt="arena">
+                <p class="desc-img">E-sport arena</p>
+            </div>
+        </section>
+
+        
+
+        <footer class="footer">
+            <div class="footer-box1">
+                <div>
+                    <h3 class="footer_title-1"> Nedavno ste posetili:</h3>
+                    <ul class="footer_list-1" id="popular-links"></ul>
+                </div>
+            </div>
+            <div class="footer-box2">
+                <h3 class="footer-sponsors">Sponzori:</h3>
+                <img src="./slike/cocaColaa.png" alt="cocaCola">
+                <img src="./slike/tst.png" alt="tst">
+                <img src="./slike/nvidia.png" alt="nvidia">
+                <img src="./slike/logitech.png" alt="logitech">
+                <img src="./slike/srbija.png" alt="esport savez Srbije">
+            </div>
+        </footer>  
+
+    </body>
+</html>

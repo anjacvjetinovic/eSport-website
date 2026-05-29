@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>eSport | Igre</title>
+        <link rel="stylesheet" href="./stil/stil.css">
+        <link rel="website icon" type="png" href="./slike/esportLogo.webp">
+        <script src="stranice.js"></script>
+
+
+        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css" integrity="sha512-Evv84Mr4kqVGRNSgIGL/F/aIDqQb7xQ2vcrdIwxfjThSH8CSR7PBEakCr51Ck+w+/U6swU2Im1vVX0SVk9ABhg==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+        <link href="https://fonts.googleapis.com/css2?family=Playfair+Display&display=swap" rel="stylesheet">
+        
+    </head>
+    <body>
+        <div class="container1">
+            <header class="header-1">
+                <h1 class="title-header-1">E-SPORT</h1>
+
+                <!--  prozirnost
+                    <div class="overlay">
+                        <h1 class="title-header-1">E-SPORT</h1>
+                     </div>
+                -->
+            </header>
+            <nav>
+                <div class="menu-toggle" onclick="document.querySelector('nav ul').classList.toggle('show')">
+                    <i class="fa-solid fa-bars"></i>
+                  </div>
+                <ul>
+                    <li><a href="index.html" onclick="trackVisit('index.html')">POČETNA</a></li>
+                    <li><a href="turniri.html" onclick="trackVisit('turniri.html')">TURNIRI</a></li>
+                    <li><a href="galerija.html" onclick="trackVisit('galerija.html')">GALERIJA</a></li>
+                    <li class="active"><a href="igre.html" onclick="trackVisit('igre.html')">IGRE</a></li>
+                    <li><a href="kontakt.html" onclick="trackVisit('kontakt.html')">KONTAKT</a></li>
+                </ul>    
+            </nav>
+        </div>
+
+        <header class="headerGame">
+            <h1 id="game">Upoznajte se sa najpopularnijim e-Sport igrama</h1>
+        </header>
+
+        <section class="gameList">
+            <div class="gameCard">
+                <img src="./slike/league-of-legends.webp" alt="league-of-legends">
+                <h2>League of legends</h2>
+                <p>,<i>League of Legends</i> je jedna od najpopularnijih MOBA igara na svetu, lansirana 2009. 
+                    godine od strane Riot Games-a. Tokom godina, Već 
+                    2011. godine održano je prvo Svetsko prvenstvo, a danas finale gleda više miliona ljudi širom planete.
+                    Sa stalnim takmičenjima, regionalnim ligama i legendarnim igračima, LoL je obeležio 
+                    novu eru digitalnog sporta i postao simbol zajedništva gamera širom sveta.</p>
+                <a href="https://www.leagueoflegends.com/en-gb/" target="_blank" class="btn-vise2">Zvanični sajt</a>
+            </div>
+            <div class="gameCard">
+                <img src="./slike/fortnite.jfif" alt="fortnite">
+                <h2>Fortnite</h2>
+                <p><i>Fortnite</i>, lansiran 2017. godine od strane Epic Games-a, brzo je postao globalni fenomen. 
+                    Njegov Battle Royale mod spojio je zabavnu igru, kreativnost i stalne sadržaje, privlačeći milione igrača širom sveta. 
+                    U e-sportu, posebno se pamti World Cup 2019, koji je oborio rekorde sa nagradnim fondom od 30 miliona dolara
+                     i učvrstio Fortnite kao jednu od najuticajnijih igara u modernom gejmingu.</p> <br>
+                 <a href="https://www.fortnite.com/" target="_blank" class="btn-vise2">Zvanični sajt</a>
+            </div>
+            <div class="gameCard">
+                <img src="./slike/dota2.jpg" alt="dota2">
+                <h2>Dota 2</h2>
+                <p><i>Dota 2</i>, razvijena od strane Valve-a 2013. godine. 
+                    Njena najveća snaga leži u takmičarskoj sceni - posebno kroz The International, 
+                    turnir koji iz godine u godinu obara rekorde sa milionskim nagradnim fondovima finansiranim donacijama igrača. 
+                    Ova igra je postala simbol ozbiljnog e-sporta i inspiracija generacijama profesionalnih gejmera.</p> <br> <br>
+                <a href="https://www.dota2.com/home" target="_blank" class="btn-vise2">Zvanični sajt</a>
+            </div>
+            <div class="gameCard">
+                <img src="./slike/hearthStone.jpg" alt="hearthStone">
+                <h2>Hearthstone</h2>
+                <p><i>Hearthstone</i>, digitalna kartaška igra koju je Blizzard lansirao 2014. godine, brzo je osvojila milione igrača 
+                    <br>zahvaljujući jednostavnom, ali strateškom gameplay-u. Na e-sport sceni postala je prepoznatljiva kroz globalne 
+                    turnire poput Hearthstone World Championship-a, gde najbolji igrači pokazuju svoju kreativnost i veštine u građenju 
+                    špilova i taktici.</p> <br> <br>
+                 <a href="https://hearthstone.blizzard.com/en-us" target="_blank" class="btn-vise2">Zvanični sajt</a>
+                </div>
+            <div class="gameCard">
+                <img src="./slike/pubg.jpg" alt="pubg">
+                <h2>PUBG</h2>
+                <p><i>PlayerUnknown’s Battlegrounds (PUBG)</i>, izašao 2017. godine, jedan je od pionira battle royale žanra i igra koja je 
+                    postavila temelje za masovnu popularnost tog formata. Na e-sport sceni PUBG se istakao kroz turnire poput PUBG 
+                    Global Championship-a, gde timovi iz celog sveta demonstriraju taktiku, preciznost i timsku igru. </p> <br> <br>
+                 <a href="https://pubg.com/en/main" target="_blank" class="btn-vise2">Zvanični sajt</a>
+            </div>
+            <div class="gameCard">
+                <img src="./slike/rocketLeague.jfif" alt="rocketLeague">
+                <h2>Rocket League</h2>
+                <p><i>Rocket League</i>, lansiran 2015. godine, spoj fudbala i vožnje automobila brzo je postao globalni e-sport fenomen. 
+                    Sa jednostavnim, ali uzbudljivim pravilima, igra je privukla milione igrača i gledalaca. Njena e-sport scena 
+                    razvila se kroz Rocket League Championship Series (RLCS), gde najbolji timovi iz celog sveta osvajaju prestižne 
+                    titule i nagrade.</p> <br> <br>
+                 <a href="https://www.rocketleague.com/en/" target="_blank" class="btn-vise2">Zvanični sajt</a>
+            </div>
+            <div class="gameCard">
+                <img src="./slike/takken.jpg" alt="takken">
+                <h2>Takken</h2>
+                <p><i>Tekken</i> je jedan od najpoznatijih borilačkih serijala u istoriji video igara, prvi put predstavljen još 1994. 
+                    godine. Sa svojim prepoznatljivim likovima i dinamičnim borbama, postao je stub fighting e-sporta. 
+                    Tokom godina, Tekken turniri poput EVO okupili su najbolje igrače sveta i učvrstili igru kao 
+                    nezaobilazni deo globalne e-sport scene.</p> <br> <br>
+                <a href="https://tekken.com/" target="_blank" class="btn-vise2">Zvanični sajt</a>
+
+            </div>
+            <div class="gameCard">
+                <img src="./slike/valorant.jpg" alt="valorant">
+                <h2>Valorant</h2>
+                <p><i>Valorant</i>, taktički FPS koji je Riot Games izbacio 2020. godine, brzo je osvojio e-sport scenu. 
+                    Kombinuje precizno pucanje sa jedinstvenim sposobnostima agenata, što daje igri posebnu dubinu i strategiju. 
+                    Sa zvaničnim ligama poput Valorant Champions Tour (VCT), igra je za kratko vreme postala jedan od vodećih naslova u
+                     profesionalnom gejmingu.</p> <br> <br>
+                 <a href="https://playvalorant.com/en-us/" target="_blank" class="btn-vise2">Zvanični sajt</a>          
+            </div>
+        </section>
+
+
+        <footer class="footer">
+            <div class="footer-box1">
+                <div>
+                    <h3 class="footer_title-1"> Nedavno ste posetili:</h3>
+                    <ul class="footer_list-1" id="popular-links"></ul>
+                </div>
+            </div>
+            <div class="footer-box2">
+                <h3 class="footer-sponsors">Sponzori:</h3>
+                <img src="./slike/cocaColaa.png" alt="cocaCola">
+                <img src="./slike/tst.png" alt="tst">
+                <img src="./slike/nvidia.png" alt="nvidia">
+                <img src="./slike/logitech.png" alt="logitech">
+                <img src="./slike/srbija.png" alt="esport savez Srbije">
+            </div>
+        </footer>  
+
+    </body>
+</html>
